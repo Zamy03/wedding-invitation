@@ -91,7 +91,7 @@ export const data = {
 
     audio: './src/assets/audio/wedding.mp3',
 
-    api: 'https://script.google.com/macros/s/AKfycbz-PEBeNYrGOoZB7YrqLMcWjQ3lYmGY0oxi7DauhQJSIVz9P6UZhspqobusDak1uKZi/exec',
+    api: 'https://script.google.com/macros/s/AKfycbxgMwHx54zLvlwYHG1ST3bn9Vw9Fv-83oTA0vk45G4-V4-BGS1-WvcuPSuNJxFMpaic/exec',
 
     navbar: [
         {
